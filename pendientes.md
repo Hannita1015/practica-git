@@ -10,3 +10,4 @@
 - Tarea mía 2
 - Tarea de la compañera 2
 - Practicar stash y resolución de conflictos
+Línea editada desde la rama final
